@@ -1,7 +1,7 @@
 import './Footer.css'
 
 function Footer() {
-  const linkedInUrl = 'https://www.linkedin.com/company/product-manager-accelerator'
+  const linkedInUrl = 'https://www.linkedin.com/school/pmaccelerator/'
 
   return (
     <footer className="app-footer">
@@ -13,7 +13,7 @@ function Footer() {
         <div className="footer-section footer-about">
           <p className="footer-label">About PM Accelerator</p>
           <p>
-            PM Accelerator is a program that helps product managers develop their skills and advance their careers through hands-on experience and mentorship.
+           From entry-level to VP of Product, we support PM professionals through every stage of their careers.
           </p>
           <p className="footer-link">
             <a href={linkedInUrl} target="_blank" rel="noopener noreferrer">
